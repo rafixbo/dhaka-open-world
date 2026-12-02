@@ -1,0 +1,57 @@
+[
+  {
+    "id": "taxi",
+    "title_bn": "ট্যাক্সি: যাত্রী নিয়ে যাও",
+    "desc_bn": "যাত্রীকে তুলে গন্তব্যে পৌঁছে দাও। গাড়িতে ওঠো, মার্কার অনুসরণ করো।",
+    "reward": 300,
+    "time_limit": 240,
+    "target_lat": 23.7333,
+    "target_lon": 90.3854,
+    "target_bn": "নিউ মার্কেট",
+    "need_vehicle": true
+  },
+  {
+    "id": "delivery",
+    "title_bn": "ডেলিভারি: পার্সেল পৌঁছে দাও",
+    "desc_bn": "পার্সেল নিয়ে ধানমন্ডি থেকে বসুন্ধরা সিটি যাও। সময়মতো পৌঁছালে বোনাস!",
+    "reward": 250,
+    "time_limit": 300,
+    "target_lat": 23.8075,
+    "target_lon": 90.4197,
+    "target_bn": "বসুন্ধরা সিটি",
+    "need_vehicle": false
+  },
+  {
+    "id": "escape",
+    "title_bn": "পুলিশের হাত থেকে পালাও",
+    "desc_bn": "পুলিশ তোমাকে খুঁজছে! ৯০ সেকেন্ড ধরা না পড়ে থাকো।",
+    "reward": 500,
+    "time_limit": 90,
+    "target_lat": 23.746,
+    "target_lon": 90.375,
+    "target_bn": "ধানমন্ডি",
+    "need_vehicle": false
+  },
+  {
+    "id": "metro",
+    "title_bn": "মেট্রো: সময়মতো স্টেশনে পৌঁছাও",
+    "desc_bn": "ফার্মগেট মেট্রো স্টেশনে সময়মতো পৌঁছাও, তারপর ট্রেনে ওঠো।",
+    "reward": 200,
+    "time_limit": 180,
+    "target_lat": 23.756,
+    "target_lon": 90.389,
+    "target_bn": "ফার্মগেট স্টেশন",
+    "need_vehicle": false
+  },
+  {
+    "id": "coins",
+    "title_bn": "ঢাকায় কয়েন সংগ্রহ করো",
+    "desc_bn": "ধানমন্ডির আশেপাশে ছড়িয়ে থাকা ৮টি কয়েন সংগ্রহ করো।",
+    "reward": 400,
+    "time_limit": 300,
+    "target_lat": 23.746,
+    "target_lon": 90.375,
+    "target_bn": "ধানমন্ডি লেক",
+    "need_vehicle": false
+  }
+]

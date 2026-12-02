@@ -18,3 +18,5 @@ debug.keystore
 # OS
 .DS_Store
 Thumbs.db
+data/extracted/
+.godot/

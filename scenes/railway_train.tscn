@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dhakarail0001"]
+[ext_resource type="Script" path="res://scripts/railway_train.gd" id="1"]
+[node name="RailwayTrain" type="CharacterBody3D"]
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1")

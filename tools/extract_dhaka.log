@@ -1,0 +1,23 @@
+2026-12-02 17:40:11,036 INFO PBF: /home/hatch/workspace/dhaka-open-world/.osm-cache/bangladesh-latest.osm.pbf (356.3 MB)
+2026-12-02 17:40:11,037 INFO BBox lat 23.68-23.92 lon 90.33-90.50
+2026-12-02 17:40:11,037 INFO Min building area 30 m2, footprint simplify 0.5 m
+2026-12-02 17:40:11,037 INFO Location index: sparse_file_array,/home/hatch/workspace/.osm-work/node_locations.store
+2026-12-02 17:40:36,679 INFO nodes scanned: 5M
+2026-12-02 17:40:55,837 INFO nodes scanned: 10M
+2026-12-02 17:41:14,697 INFO nodes scanned: 15M
+2026-12-02 17:41:32,152 INFO nodes scanned: 20M
+2026-12-02 17:41:50,220 INFO nodes scanned: 25M
+2026-12-02 17:42:07,685 INFO nodes scanned: 30M
+2026-12-02 17:42:26,188 INFO nodes scanned: 35M
+2026-12-02 17:42:44,931 INFO nodes scanned: 40M
+2026-12-02 17:43:03,177 INFO nodes scanned: 45M
+2026-12-02 17:43:21,640 INFO nodes scanned: 50M
+2026-12-02 17:43:39,821 INFO nodes scanned: 55M
+2026-12-02 17:43:57,866 INFO nodes scanned: 60M
+2026-12-02 17:44:15,413 INFO nodes scanned: 65M
+2026-12-02 17:52:52,416 INFO Scan done in 761.4s
+2026-12-02 17:52:52,433 INFO Fallback places added (2): ['Curzon Hall', 'Jatiya Sangsad Bhaban']
+2026-12-02 17:53:14,419 INFO buildings kept=538699 dropped_small=91906 dropped_bad_geom=0
+2026-12-02 17:53:14,419 INFO roads=34707 water_polys=2188 water_lines=1922 green=1357 landuse=762 rail_ways=218 rail_routes=6 places=9066
+2026-12-02 17:53:14,419 INFO output bytes: {'buildings.geojson': 185663862, 'roads.geojson': 12666853, 'water.geojson': 2419664, 'green.geojson': 496344, 'landuse.geojson': 361531, 'rail.geojson': 95622, 'places.geojson': 1787735, 'rail_routes.json': 47494}
+2026-12-02 17:53:14,419 INFO TOTAL 783.4s — stats: /home/hatch/workspace/dhaka-open-world/data/dhaka_stats.json

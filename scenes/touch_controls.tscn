@@ -1,0 +1,73 @@
+[gd_scene load_steps=2 format=3 uid="uid://dhakatouch001"]
+[ext_resource type="Script" path="res://scripts/touch_controls.gd" id="1"]
+[node name="TouchControls" type="CanvasLayer"]
+script = ExtResource("1")
+[node name="LeftSide" type="Control" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -220.0
+offset_right = 220.0
+offset_bottom = 0.0
+[node name="JoystickBase" type="Panel" parent="LeftSide"]
+offset_left = 40.0
+offset_top = 40.0
+offset_right = 180.0
+offset_bottom = 180.0
+[node name="JoystickKnob" type="Panel" parent="LeftSide/JoystickBase"]
+offset_left = 45.0
+offset_top = 45.0
+offset_right = 95.0
+offset_bottom = 95.0
+[node name="RightSide" type="Control" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -260.0
+offset_top = -430.0
+offset_right = 0.0
+offset_bottom = 0.0
+[node name="JumpButton" type="Button" parent="RightSide"]
+offset_left = 10.0
+offset_top = 0.0
+offset_right = 120.0
+offset_bottom = 52.0
+text = "লাফ"
+[node name="EnterButton" type="Button" parent="RightSide"]
+offset_left = 10.0
+offset_top = 58.0
+offset_right = 120.0
+offset_bottom = 110.0
+text = "🚗 গাড়ি"
+[node name="ShootButton" type="Button" parent="RightSide"]
+offset_left = 10.0
+offset_top = 116.0
+offset_right = 120.0
+offset_bottom = 168.0
+text = "🔫 গুলি"
+[node name="HornButton" type="Button" parent="RightSide"]
+offset_left = 10.0
+offset_top = 174.0
+offset_right = 120.0
+offset_bottom = 226.0
+text = "📯 হর্ন"
+[node name="BrakeButton" type="Button" parent="RightSide"]
+offset_left = 10.0
+offset_top = 232.0
+offset_right = 120.0
+offset_bottom = 284.0
+text = "ব্রেক"
+[node name="RadioButton" type="Button" parent="RightSide"]
+offset_left = 10.0
+offset_top = 290.0
+offset_right = 120.0
+offset_bottom = 342.0
+text = "📻 রেডিও"
+[node name="CameraButton" type="Button" parent="RightSide"]
+offset_left = 10.0
+offset_top = 348.0
+offset_right = 120.0
+offset_bottom = 400.0
+text = "📷 ক্যামেরা"

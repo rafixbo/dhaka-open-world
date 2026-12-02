@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dhakametro001"]
+[ext_resource type="Script" path="res://scripts/metro_train.gd" id="1"]
+[node name="MetroTrain" type="CharacterBody3D"]
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1")

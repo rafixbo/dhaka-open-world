@@ -1,0 +1,47 @@
+{
+  "buildings_seen": 630605,
+  "buildings_kept": 538699,
+  "buildings_dropped_small": 91906,
+  "buildings_dropped_bad_geom": 0,
+  "roads_seen": 34707,
+  "roads_kept": 34707,
+  "water_polys": 2188,
+  "water_lines": 1922,
+  "green_polys": 1357,
+  "landuse_polys": 762,
+  "rail_ways": 218,
+  "rail_routes": 6,
+  "places_nodes": 10098,
+  "places_ways": 209,
+  "places_areas": 166,
+  "nodes_total": 66238244,
+  "ways_total": 12813550,
+  "areas_total": 12140510,
+  "relations_total": 7787,
+  "bbox": {
+    "lat_min": 23.68,
+    "lat_max": 23.92,
+    "lon_min": 90.33,
+    "lon_max": 90.5
+  },
+  "pbf_bytes": 356290732,
+  "elapsed_s": 783.4,
+  "places_total": 9066,
+  "fallbacks_used": [
+    "Curzon Hall",
+    "Jatiya Sangsad Bhaban"
+  ],
+  "rail_routes_total": 6,
+  "output_files_bytes": {
+    "buildings.geojson": 185663862,
+    "roads.geojson": 12666853,
+    "water.geojson": 2419664,
+    "green.geojson": 496344,
+    "landuse.geojson": 361531,
+    "rail.geojson": 95622,
+    "places.geojson": 1787735,
+    "rail_routes.json": 47494
+  },
+  "min_building_area_m2": 30.0,
+  "footprint_simplify_m": 0.5
+}

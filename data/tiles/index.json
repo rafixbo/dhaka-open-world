@@ -1,0 +1,4695 @@
+{
+ "origin": {
+  "lat": 23.81,
+  "lon": 90.41
+ },
+ "tile_m": 2000.0,
+ "bbox": {
+  "lat_min": 23.68,
+  "lat_max": 23.92,
+  "lon_min": 90.33,
+  "lon_max": 90.5
+ },
+ "tiles": [
+  {
+   "tile": "-1_-1",
+   "tx": -1,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 3090,
+    "roads": 351,
+    "water": 48,
+    "green": 33,
+    "rail": 2,
+    "places": 18
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 661253
+  },
+  {
+   "tile": "-1_-2",
+   "tx": -1,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 521,
+    "roads": 80,
+    "water": 16,
+    "green": 32,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.6,
+    "zone": "local_market",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.3
+   },
+   "bytes": 130875
+  },
+  {
+   "tile": "-1_-3",
+   "tx": -1,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 3022,
+    "roads": 300,
+    "water": 9,
+    "green": 2,
+    "rail": 9,
+    "places": 26
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 589976
+  },
+  {
+   "tile": "-1_-4",
+   "tx": -1,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 7103,
+    "roads": 482,
+    "water": 19,
+    "green": 14,
+    "rail": 4,
+    "places": 70
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1341790
+  },
+  {
+   "tile": "-1_-5",
+   "tx": -1,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 6810,
+    "roads": 267,
+    "water": 24,
+    "green": 7,
+    "rail": 12,
+    "places": 64
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1286331
+  },
+  {
+   "tile": "-1_-6",
+   "tx": -1,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 8995,
+    "roads": 217,
+    "water": 17,
+    "green": 6,
+    "rail": 13,
+    "places": 53
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1692501
+  },
+  {
+   "tile": "-1_-7",
+   "tx": -1,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 594,
+    "roads": 39,
+    "water": 9,
+    "green": 2,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 120933
+  },
+  {
+   "tile": "-1_-8",
+   "tx": -1,
+   "ty": -8,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": -16000.0,
+    "z_max": -14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1610
+  },
+  {
+   "tile": "-1_0",
+   "tx": -1,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 2515,
+    "roads": 351,
+    "water": 50,
+    "green": 82,
+    "rail": 2,
+    "places": 50
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 587464
+  },
+  {
+   "tile": "-1_1",
+   "tx": -1,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 5770,
+    "roads": 532,
+    "water": 27,
+    "green": 20,
+    "rail": 3,
+    "places": 245
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1144053
+  },
+  {
+   "tile": "-1_2",
+   "tx": -1,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 6031,
+    "roads": 535,
+    "water": 4,
+    "green": 13,
+    "rail": 19,
+    "places": 118
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1185219
+  },
+  {
+   "tile": "-1_3",
+   "tx": -1,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 5159,
+    "roads": 669,
+    "water": 19,
+    "green": 47,
+    "rail": 9,
+    "places": 583
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1168076
+  },
+  {
+   "tile": "-1_4",
+   "tx": -1,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 4725,
+    "roads": 948,
+    "water": 640,
+    "green": 154,
+    "rail": 2,
+    "places": 152
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1218470
+  },
+  {
+   "tile": "-1_5",
+   "tx": -1,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 12000,
+    "roads": 821,
+    "water": 887,
+    "green": 81,
+    "rail": 0,
+    "places": 345
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2519818
+  },
+  {
+   "tile": "-1_6",
+   "tx": -1,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 10853,
+    "roads": 500,
+    "water": 37,
+    "green": 5,
+    "rail": 0,
+    "places": 40
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1990682
+  },
+  {
+   "tile": "-1_7",
+   "tx": -1,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 42,
+    "roads": 53,
+    "water": 3,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 22367
+  },
+  {
+   "tile": "-1_8",
+   "tx": -1,
+   "ty": 8,
+   "bounds_m": {
+    "x_min": -2000.0,
+    "x_max": 0.0,
+    "z_min": 16000.0,
+    "z_max": 18000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 0,
+    "green": 0,
+    "rail": 1,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 474
+  },
+  {
+   "tile": "-2_-1",
+   "tx": -2,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 12000,
+    "roads": 693,
+    "water": 60,
+    "green": 42,
+    "rail": 0,
+    "places": 90
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2292466
+  },
+  {
+   "tile": "-2_-2",
+   "tx": -2,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 4279,
+    "roads": 383,
+    "water": 39,
+    "green": 10,
+    "rail": 0,
+    "places": 146
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 891000
+  },
+  {
+   "tile": "-2_-3",
+   "tx": -2,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 3369,
+    "roads": 236,
+    "water": 25,
+    "green": 6,
+    "rail": 0,
+    "places": 161
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 683309
+  },
+  {
+   "tile": "-2_-4",
+   "tx": -2,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 7939,
+    "roads": 386,
+    "water": 16,
+    "green": 4,
+    "rail": 0,
+    "places": 18
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1473788
+  },
+  {
+   "tile": "-2_-5",
+   "tx": -2,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 7456,
+    "roads": 283,
+    "water": 20,
+    "green": 2,
+    "rail": 0,
+    "places": 14
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1399581
+  },
+  {
+   "tile": "-2_-6",
+   "tx": -2,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 6437,
+    "roads": 154,
+    "water": 83,
+    "green": 0,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1247457
+  },
+  {
+   "tile": "-2_-7",
+   "tx": -2,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 956,
+    "roads": 24,
+    "water": 5,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 187643
+  },
+  {
+   "tile": "-2_-8",
+   "tx": -2,
+   "ty": -8,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": -16000.0,
+    "z_max": -14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 4,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 2284
+  },
+  {
+   "tile": "-2_0",
+   "tx": -2,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 10378,
+    "roads": 691,
+    "water": 19,
+    "green": 23,
+    "rail": 2,
+    "places": 281
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1993886
+  },
+  {
+   "tile": "-2_1",
+   "tx": -2,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 4453,
+    "roads": 440,
+    "water": 18,
+    "green": 37,
+    "rail": 4,
+    "places": 163
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 921930
+  },
+  {
+   "tile": "-2_2",
+   "tx": -2,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 2212,
+    "roads": 398,
+    "water": 19,
+    "green": 73,
+    "rail": 2,
+    "places": 85
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 536141
+  },
+  {
+   "tile": "-2_3",
+   "tx": -2,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 6931,
+    "roads": 556,
+    "water": 4,
+    "green": 21,
+    "rail": 0,
+    "places": 651
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1436552
+  },
+  {
+   "tile": "-2_4",
+   "tx": -2,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 7361,
+    "roads": 622,
+    "water": 22,
+    "green": 69,
+    "rail": 0,
+    "places": 669
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1509009
+  },
+  {
+   "tile": "-2_5",
+   "tx": -2,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 12000,
+    "roads": 598,
+    "water": 8,
+    "green": 32,
+    "rail": 0,
+    "places": 28
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2273841
+  },
+  {
+   "tile": "-2_6",
+   "tx": -2,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 5438,
+    "roads": 240,
+    "water": 31,
+    "green": 3,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1011586
+  },
+  {
+   "tile": "-2_7",
+   "tx": -2,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": -4000.0,
+    "x_max": -2000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 68,
+    "roads": 9,
+    "water": 6,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 16386
+  },
+  {
+   "tile": "-3_-1",
+   "tx": -3,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 12000,
+    "roads": 745,
+    "water": 21,
+    "green": 18,
+    "rail": 2,
+    "places": 290
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2330843
+  },
+  {
+   "tile": "-3_-2",
+   "tx": -3,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 4117,
+    "roads": 307,
+    "water": 32,
+    "green": 10,
+    "rail": 4,
+    "places": 13
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 844473
+  },
+  {
+   "tile": "-3_-3",
+   "tx": -3,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 191,
+    "roads": 259,
+    "water": 21,
+    "green": 0,
+    "rail": 2,
+    "places": 4
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 123911
+  },
+  {
+   "tile": "-3_-4",
+   "tx": -3,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 869,
+    "roads": 296,
+    "water": 15,
+    "green": 0,
+    "rail": 58,
+    "places": 6
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 225035
+  },
+  {
+   "tile": "-3_-5",
+   "tx": -3,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 1483,
+    "roads": 103,
+    "water": 43,
+    "green": 0,
+    "rail": 0,
+    "places": 7
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 319856
+  },
+  {
+   "tile": "-3_-6",
+   "tx": -3,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 2428,
+    "roads": 115,
+    "water": 36,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 486685
+  },
+  {
+   "tile": "-3_-7",
+   "tx": -3,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 203,
+    "roads": 11,
+    "water": 3,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 42945
+  },
+  {
+   "tile": "-3_0",
+   "tx": -3,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 11338,
+    "roads": 987,
+    "water": 9,
+    "green": 21,
+    "rail": 2,
+    "places": 621
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2205189
+  },
+  {
+   "tile": "-3_1",
+   "tx": -3,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 10232,
+    "roads": 937,
+    "water": 23,
+    "green": 15,
+    "rail": 0,
+    "places": 209
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2014081
+  },
+  {
+   "tile": "-3_2",
+   "tx": -3,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 10702,
+    "roads": 785,
+    "water": 9,
+    "green": 38,
+    "rail": 0,
+    "places": 263
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2091482
+  },
+  {
+   "tile": "-3_3",
+   "tx": -3,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 9483,
+    "roads": 724,
+    "water": 30,
+    "green": 23,
+    "rail": 0,
+    "places": 110
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1895803
+  },
+  {
+   "tile": "-3_4",
+   "tx": -3,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 7696,
+    "roads": 431,
+    "water": 37,
+    "green": 5,
+    "rail": 0,
+    "places": 24
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1415084
+  },
+  {
+   "tile": "-3_5",
+   "tx": -3,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 7436,
+    "roads": 277,
+    "water": 17,
+    "green": 5,
+    "rail": 0,
+    "places": 9
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1389222
+  },
+  {
+   "tile": "-3_6",
+   "tx": -3,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 1313,
+    "roads": 85,
+    "water": 29,
+    "green": 1,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 258884
+  },
+  {
+   "tile": "-3_7",
+   "tx": -3,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": -6000.0,
+    "x_max": -4000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 117,
+    "roads": 8,
+    "water": 13,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.25,
+    "zone": "residential",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 26820
+  },
+  {
+   "tile": "-4_-1",
+   "tx": -4,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 1103,
+    "roads": 126,
+    "water": 30,
+    "green": 9,
+    "rail": 0,
+    "places": 38
+   },
+   "crowd": {
+    "density": 0.85,
+    "zone": "university",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 299961
+  },
+  {
+   "tile": "-4_-2",
+   "tx": -4,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 741,
+    "roads": 77,
+    "water": 21,
+    "green": 1,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.85,
+    "zone": "university",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 156386
+  },
+  {
+   "tile": "-4_-3",
+   "tx": -4,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 498,
+    "roads": 61,
+    "water": 24,
+    "green": 2,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 128417
+  },
+  {
+   "tile": "-4_-4",
+   "tx": -4,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 1780,
+    "roads": 76,
+    "water": 12,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 342140
+  },
+  {
+   "tile": "-4_-5",
+   "tx": -4,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 452,
+    "roads": 51,
+    "water": 10,
+    "green": 0,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 101741
+  },
+  {
+   "tile": "-4_-6",
+   "tx": -4,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 266,
+    "roads": 11,
+    "water": 7,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 61342
+  },
+  {
+   "tile": "-4_-7",
+   "tx": -4,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 6,
+    "roads": 1,
+    "water": 2,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 2981
+  },
+  {
+   "tile": "-4_-8",
+   "tx": -4,
+   "ty": -8,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": -16000.0,
+    "z_max": -14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 740
+  },
+  {
+   "tile": "-4_0",
+   "tx": -4,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 7698,
+    "roads": 386,
+    "water": 13,
+    "green": 7,
+    "rail": 0,
+    "places": 67
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1394207
+  },
+  {
+   "tile": "-4_1",
+   "tx": -4,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 6448,
+    "roads": 436,
+    "water": 22,
+    "green": 5,
+    "rail": 0,
+    "places": 37
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1227867
+  },
+  {
+   "tile": "-4_2",
+   "tx": -4,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 6278,
+    "roads": 326,
+    "water": 10,
+    "green": 10,
+    "rail": 0,
+    "places": 15
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1138742
+  },
+  {
+   "tile": "-4_3",
+   "tx": -4,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 4489,
+    "roads": 319,
+    "water": 11,
+    "green": 1,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 833752
+  },
+  {
+   "tile": "-4_4",
+   "tx": -4,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 6134,
+    "roads": 295,
+    "water": 15,
+    "green": 5,
+    "rail": 0,
+    "places": 10
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1109391
+  },
+  {
+   "tile": "-4_5",
+   "tx": -4,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 2581,
+    "roads": 103,
+    "water": 32,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.25,
+    "zone": "residential",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 490243
+  },
+  {
+   "tile": "-4_6",
+   "tx": -4,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 696,
+    "roads": 75,
+    "water": 63,
+    "green": 0,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.25,
+    "zone": "residential",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 159615
+  },
+  {
+   "tile": "-4_7",
+   "tx": -4,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": -8000.0,
+    "x_max": -6000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 25,
+    "roads": 4,
+    "water": 30,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 12150
+  },
+  {
+   "tile": "-5_-1",
+   "tx": -5,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 6,
+    "green": 1,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 12052
+  },
+  {
+   "tile": "-5_-2",
+   "tx": -5,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 4,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 3088
+  },
+  {
+   "tile": "-5_-3",
+   "tx": -5,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 71,
+    "roads": 5,
+    "water": 4,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 17688
+  },
+  {
+   "tile": "-5_-4",
+   "tx": -5,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 134,
+    "roads": 27,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 29399
+  },
+  {
+   "tile": "-5_-5",
+   "tx": -5,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 576,
+    "roads": 37,
+    "water": 2,
+    "green": 1,
+    "rail": 0,
+    "places": 3
+   },
+   "crowd": {
+    "density": 0.7,
+    "zone": "commercial",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 114266
+  },
+  {
+   "tile": "-5_-6",
+   "tx": -5,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 1,
+    "roads": 12,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 4817
+  },
+  {
+   "tile": "-5_-7",
+   "tx": -5,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 3,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1479
+  },
+  {
+   "tile": "-5_0",
+   "tx": -5,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 269,
+    "roads": 6,
+    "water": 6,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 54263
+  },
+  {
+   "tile": "-5_1",
+   "tx": -5,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 688,
+    "roads": 36,
+    "water": 3,
+    "green": 0,
+    "rail": 0,
+    "places": 3
+   },
+   "crowd": {
+    "density": 0.6,
+    "zone": "local_market",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.3
+   },
+   "bytes": 128697
+  },
+  {
+   "tile": "-5_2",
+   "tx": -5,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 28,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 4255
+  },
+  {
+   "tile": "-5_3",
+   "tx": -5,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 172,
+    "roads": 26,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.25,
+    "zone": "residential",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 37803
+  },
+  {
+   "tile": "-5_4",
+   "tx": -5,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 342,
+    "roads": 46,
+    "water": 3,
+    "green": 2,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 80115
+  },
+  {
+   "tile": "-5_5",
+   "tx": -5,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 20,
+    "roads": 32,
+    "water": 5,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 9828
+  },
+  {
+   "tile": "-5_6",
+   "tx": -5,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 111,
+    "roads": 10,
+    "water": 12,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 26332
+  },
+  {
+   "tile": "-5_7",
+   "tx": -5,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": -10000.0,
+    "x_max": -8000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 1,
+    "water": 6,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 2311
+  },
+  {
+   "tile": "-6_-3",
+   "tx": -6,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 1,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 540
+  },
+  {
+   "tile": "-6_-4",
+   "tx": -6,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 1,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 490
+  },
+  {
+   "tile": "-6_-5",
+   "tx": -6,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1151
+  },
+  {
+   "tile": "-6_-7",
+   "tx": -6,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 3,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 2778
+  },
+  {
+   "tile": "-6_-8",
+   "tx": -6,
+   "ty": -8,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": -16000.0,
+    "z_max": -14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 3,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1420
+  },
+  {
+   "tile": "-6_0",
+   "tx": -6,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 2,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 10001
+  },
+  {
+   "tile": "-6_1",
+   "tx": -6,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 952
+  },
+  {
+   "tile": "-6_6",
+   "tx": -6,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": -12000.0,
+    "x_max": -10000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 1,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 746
+  },
+  {
+   "tile": "0_-1",
+   "tx": 0,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 6299,
+    "roads": 445,
+    "water": 26,
+    "green": 9,
+    "rail": 2,
+    "places": 274
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1200180
+  },
+  {
+   "tile": "0_-2",
+   "tx": 0,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 5676,
+    "roads": 312,
+    "water": 13,
+    "green": 2,
+    "rail": 2,
+    "places": 10
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1047709
+  },
+  {
+   "tile": "0_-3",
+   "tx": 0,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 9287,
+    "roads": 303,
+    "water": 61,
+    "green": 3,
+    "rail": 3,
+    "places": 230
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1706119
+  },
+  {
+   "tile": "0_-4",
+   "tx": 0,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 9605,
+    "roads": 310,
+    "water": 26,
+    "green": 5,
+    "rail": 0,
+    "places": 3
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1704911
+  },
+  {
+   "tile": "0_-5",
+   "tx": 0,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 6445,
+    "roads": 210,
+    "water": 13,
+    "green": 3,
+    "rail": 0,
+    "places": 2
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1141023
+  },
+  {
+   "tile": "0_-6",
+   "tx": 0,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 5053,
+    "roads": 61,
+    "water": 16,
+    "green": 0,
+    "rail": 9,
+    "places": 40
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 913824
+  },
+  {
+   "tile": "0_-7",
+   "tx": 0,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 51,
+    "roads": 5,
+    "water": 1,
+    "green": 0,
+    "rail": 1,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 11322
+  },
+  {
+   "tile": "0_-8",
+   "tx": 0,
+   "ty": -8,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": -16000.0,
+    "z_max": -14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1201
+  },
+  {
+   "tile": "0_0",
+   "tx": 0,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 5159,
+    "roads": 535,
+    "water": 16,
+    "green": 17,
+    "rail": 0,
+    "places": 83
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 978547
+  },
+  {
+   "tile": "0_1",
+   "tx": 0,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 8549,
+    "roads": 682,
+    "water": 5,
+    "green": 12,
+    "rail": 0,
+    "places": 654
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1654383
+  },
+  {
+   "tile": "0_2",
+   "tx": 0,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 9497,
+    "roads": 771,
+    "water": 14,
+    "green": 30,
+    "rail": 0,
+    "places": 326
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1783291
+  },
+  {
+   "tile": "0_3",
+   "tx": 0,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 8854,
+    "roads": 813,
+    "water": 18,
+    "green": 44,
+    "rail": 33,
+    "places": 197
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1684933
+  },
+  {
+   "tile": "0_4",
+   "tx": 0,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 5011,
+    "roads": 664,
+    "water": 25,
+    "green": 33,
+    "rail": 61,
+    "places": 251
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1024550
+  },
+  {
+   "tile": "0_5",
+   "tx": 0,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 11604,
+    "roads": 670,
+    "water": 6,
+    "green": 37,
+    "rail": 18,
+    "places": 635
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2242145
+  },
+  {
+   "tile": "0_6",
+   "tx": 0,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 7283,
+    "roads": 419,
+    "water": 10,
+    "green": 13,
+    "rail": 0,
+    "places": 196
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1389673
+  },
+  {
+   "tile": "0_7",
+   "tx": 0,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 1226,
+    "roads": 61,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 8
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 222936
+  },
+  {
+   "tile": "0_8",
+   "tx": 0,
+   "ty": 8,
+   "bounds_m": {
+    "x_min": 0.0,
+    "x_max": 2000.0,
+    "z_min": 16000.0,
+    "z_max": 18000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 0,
+    "green": 0,
+    "rail": 1,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1522
+  },
+  {
+   "tile": "1_-1",
+   "tx": 1,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 3232,
+    "roads": 484,
+    "water": 11,
+    "green": 3,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 631585
+  },
+  {
+   "tile": "1_-2",
+   "tx": 1,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 2234,
+    "roads": 181,
+    "water": 32,
+    "green": 0,
+    "rail": 0,
+    "places": 2
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 451328
+  },
+  {
+   "tile": "1_-3",
+   "tx": 1,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 2593,
+    "roads": 78,
+    "water": 19,
+    "green": 0,
+    "rail": 0,
+    "places": 5
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 480335
+  },
+  {
+   "tile": "1_-4",
+   "tx": 1,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 4040,
+    "roads": 157,
+    "water": 26,
+    "green": 0,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 739749
+  },
+  {
+   "tile": "1_-5",
+   "tx": 1,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 1971,
+    "roads": 91,
+    "water": 35,
+    "green": 0,
+    "rail": 0,
+    "places": 2
+   },
+   "crowd": {
+    "density": 0.6,
+    "zone": "local_market",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.3
+   },
+   "bytes": 378312
+  },
+  {
+   "tile": "1_-6",
+   "tx": 1,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 508,
+    "roads": 42,
+    "water": 5,
+    "green": 0,
+    "rail": 2,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.25,
+    "zone": "residential",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 106297
+  },
+  {
+   "tile": "1_-7",
+   "tx": 1,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 90,
+    "roads": 18,
+    "water": 1,
+    "green": 0,
+    "rail": 2,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 32297
+  },
+  {
+   "tile": "1_-8",
+   "tx": 1,
+   "ty": -8,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": -16000.0,
+    "z_max": -14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1190
+  },
+  {
+   "tile": "1_0",
+   "tx": 1,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 5700,
+    "roads": 424,
+    "water": 28,
+    "green": 0,
+    "rail": 0,
+    "places": 3
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1026698
+  },
+  {
+   "tile": "1_1",
+   "tx": 1,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 7786,
+    "roads": 282,
+    "water": 46,
+    "green": 5,
+    "rail": 0,
+    "places": 40
+   },
+   "crowd": {
+    "density": 0.6,
+    "zone": "local_market",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.3
+   },
+   "bytes": 1382387
+  },
+  {
+   "tile": "1_2",
+   "tx": 1,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 6305,
+    "roads": 366,
+    "water": 12,
+    "green": 27,
+    "rail": 0,
+    "places": 42
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1135410
+  },
+  {
+   "tile": "1_3",
+   "tx": 1,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 11496,
+    "roads": 459,
+    "water": 17,
+    "green": 3,
+    "rail": 0,
+    "places": 40
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2021356
+  },
+  {
+   "tile": "1_4",
+   "tx": 1,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 7335,
+    "roads": 321,
+    "water": 27,
+    "green": 3,
+    "rail": 0,
+    "places": 6
+   },
+   "crowd": {
+    "density": 0.85,
+    "zone": "university",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1291616
+  },
+  {
+   "tile": "1_5",
+   "tx": 1,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 9942,
+    "roads": 537,
+    "water": 10,
+    "green": 8,
+    "rail": 0,
+    "places": 81
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1843620
+  },
+  {
+   "tile": "1_6",
+   "tx": 1,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 12000,
+    "roads": 835,
+    "water": 19,
+    "green": 4,
+    "rail": 12,
+    "places": 69
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 2269325
+  },
+  {
+   "tile": "1_7",
+   "tx": 1,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 746,
+    "roads": 72,
+    "water": 9,
+    "green": 0,
+    "rail": 2,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 150198
+  },
+  {
+   "tile": "1_8",
+   "tx": 1,
+   "ty": 8,
+   "bounds_m": {
+    "x_min": 2000.0,
+    "x_max": 4000.0,
+    "z_min": 16000.0,
+    "z_max": 18000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 0,
+    "green": 0,
+    "rail": 1,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 542
+  },
+  {
+   "tile": "2_-1",
+   "tx": 2,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 201,
+    "roads": 452,
+    "water": 31,
+    "green": 1,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 100170
+  },
+  {
+   "tile": "2_-2",
+   "tx": 2,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 999,
+    "roads": 250,
+    "water": 10,
+    "green": 1,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 220679
+  },
+  {
+   "tile": "2_-3",
+   "tx": 2,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 1387,
+    "roads": 33,
+    "water": 28,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 259328
+  },
+  {
+   "tile": "2_-4",
+   "tx": 2,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 1075,
+    "roads": 70,
+    "water": 8,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 211592
+  },
+  {
+   "tile": "2_-5",
+   "tx": 2,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 610,
+    "roads": 24,
+    "water": 9,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 117255
+  },
+  {
+   "tile": "2_-6",
+   "tx": 2,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 70,
+    "roads": 36,
+    "water": 6,
+    "green": 0,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 26039
+  },
+  {
+   "tile": "2_-7",
+   "tx": 2,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 10,
+    "water": 0,
+    "green": 0,
+    "rail": 2,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 6693
+  },
+  {
+   "tile": "2_0",
+   "tx": 2,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 462,
+    "roads": 286,
+    "water": 20,
+    "green": 3,
+    "rail": 0,
+    "places": 2
+   },
+   "crowd": {
+    "density": 0.85,
+    "zone": "university",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 127690
+  },
+  {
+   "tile": "2_1",
+   "tx": 2,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 55,
+    "roads": 89,
+    "water": 20,
+    "green": 2,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 26210
+  },
+  {
+   "tile": "2_2",
+   "tx": 2,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 1147,
+    "roads": 220,
+    "water": 43,
+    "green": 22,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 250828
+  },
+  {
+   "tile": "2_3",
+   "tx": 2,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 3574,
+    "roads": 172,
+    "water": 14,
+    "green": 0,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.25,
+    "zone": "residential",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 640583
+  },
+  {
+   "tile": "2_4",
+   "tx": 2,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 460,
+    "roads": 132,
+    "water": 12,
+    "green": 0,
+    "rail": 0,
+    "places": 2
+   },
+   "crowd": {
+    "density": 0.85,
+    "zone": "university",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 104366
+  },
+  {
+   "tile": "2_5",
+   "tx": 2,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 9005,
+    "roads": 369,
+    "water": 27,
+    "green": 5,
+    "rail": 0,
+    "places": 4
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1614692
+  },
+  {
+   "tile": "2_6",
+   "tx": 2,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 8336,
+    "roads": 507,
+    "water": 69,
+    "green": 2,
+    "rail": 0,
+    "places": 3
+   },
+   "crowd": {
+    "density": 0.6,
+    "zone": "local_market",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.3
+   },
+   "bytes": 1548917
+  },
+  {
+   "tile": "2_7",
+   "tx": 2,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 776,
+    "roads": 72,
+    "water": 39,
+    "green": 0,
+    "rail": 2,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 169701
+  },
+  {
+   "tile": "2_8",
+   "tx": 2,
+   "ty": 8,
+   "bounds_m": {
+    "x_min": 4000.0,
+    "x_max": 6000.0,
+    "z_min": 16000.0,
+    "z_max": 18000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 1,
+    "green": 0,
+    "rail": 2,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1238
+  },
+  {
+   "tile": "3_-1",
+   "tx": 3,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 412,
+    "roads": 181,
+    "water": 32,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 106734
+  },
+  {
+   "tile": "3_-2",
+   "tx": 3,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 1302,
+    "roads": 272,
+    "water": 15,
+    "green": 4,
+    "rail": 0,
+    "places": 4
+   },
+   "crowd": {
+    "density": 0.6,
+    "zone": "local_market",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.3
+   },
+   "bytes": 273723
+  },
+  {
+   "tile": "3_-3",
+   "tx": 3,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 325,
+    "roads": 401,
+    "water": 13,
+    "green": 0,
+    "rail": 0,
+    "places": 3
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 130453
+  },
+  {
+   "tile": "3_-4",
+   "tx": 3,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 299,
+    "roads": 106,
+    "water": 16,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 82071
+  },
+  {
+   "tile": "3_-5",
+   "tx": 3,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 221,
+    "roads": 75,
+    "water": 2,
+    "green": 0,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.6,
+    "zone": "local_market",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.3
+   },
+   "bytes": 61527
+  },
+  {
+   "tile": "3_-6",
+   "tx": 3,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 43,
+    "roads": 38,
+    "water": 3,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 21539
+  },
+  {
+   "tile": "3_-7",
+   "tx": 3,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 7,
+    "water": 1,
+    "green": 0,
+    "rail": 2,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 4715
+  },
+  {
+   "tile": "3_0",
+   "tx": 3,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 1273,
+    "roads": 100,
+    "water": 16,
+    "green": 2,
+    "rail": 0,
+    "places": 3
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 233389
+  },
+  {
+   "tile": "3_1",
+   "tx": 3,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 552,
+    "roads": 27,
+    "water": 23,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 116473
+  },
+  {
+   "tile": "3_2",
+   "tx": 3,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 823,
+    "roads": 49,
+    "water": 27,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 154847
+  },
+  {
+   "tile": "3_3",
+   "tx": 3,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 833,
+    "roads": 64,
+    "water": 28,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 161990
+  },
+  {
+   "tile": "3_4",
+   "tx": 3,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 1591,
+    "roads": 89,
+    "water": 50,
+    "green": 0,
+    "rail": 0,
+    "places": 2
+   },
+   "crowd": {
+    "density": 0.25,
+    "zone": "residential",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 305475
+  },
+  {
+   "tile": "3_5",
+   "tx": 3,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 9774,
+    "roads": 435,
+    "water": 67,
+    "green": 7,
+    "rail": 0,
+    "places": 4
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1780568
+  },
+  {
+   "tile": "3_6",
+   "tx": 3,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 6458,
+    "roads": 387,
+    "water": 69,
+    "green": 7,
+    "rail": 0,
+    "places": 20
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1233634
+  },
+  {
+   "tile": "3_7",
+   "tx": 3,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 1037,
+    "roads": 66,
+    "water": 41,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 217159
+  },
+  {
+   "tile": "3_8",
+   "tx": 3,
+   "ty": 8,
+   "bounds_m": {
+    "x_min": 6000.0,
+    "x_max": 8000.0,
+    "z_min": 16000.0,
+    "z_max": 18000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 0,
+    "green": 0,
+    "rail": 1,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 944
+  },
+  {
+   "tile": "4_-1",
+   "tx": 4,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 431,
+    "roads": 157,
+    "water": 7,
+    "green": 19,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 103444
+  },
+  {
+   "tile": "4_-2",
+   "tx": 4,
+   "ty": -2,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -4000.0,
+    "z_max": -2000.0
+   },
+   "counts": {
+    "buildings": 132,
+    "roads": 216,
+    "water": 4,
+    "green": 2,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 61959
+  },
+  {
+   "tile": "4_-3",
+   "tx": 4,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 22,
+    "roads": 267,
+    "water": 7,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 49554
+  },
+  {
+   "tile": "4_-4",
+   "tx": 4,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 1,
+    "roads": 136,
+    "water": 3,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 25023
+  },
+  {
+   "tile": "4_-5",
+   "tx": 4,
+   "ty": -5,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -10000.0,
+    "z_max": -8000.0
+   },
+   "counts": {
+    "buildings": 32,
+    "roads": 35,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 18758
+  },
+  {
+   "tile": "4_-6",
+   "tx": 4,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 16,
+    "water": 2,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 6411
+  },
+  {
+   "tile": "4_-7",
+   "tx": 4,
+   "ty": -7,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -14000.0,
+    "z_max": -12000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 3,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1603
+  },
+  {
+   "tile": "4_-8",
+   "tx": 4,
+   "ty": -8,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": -16000.0,
+    "z_max": -14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 630
+  },
+  {
+   "tile": "4_0",
+   "tx": 4,
+   "ty": 0,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 0.0,
+    "z_max": 2000.0
+   },
+   "counts": {
+    "buildings": 297,
+    "roads": 112,
+    "water": 6,
+    "green": 10,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 78661
+  },
+  {
+   "tile": "4_1",
+   "tx": 4,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 71,
+    "roads": 25,
+    "water": 6,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 24801
+  },
+  {
+   "tile": "4_2",
+   "tx": 4,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 185,
+    "roads": 21,
+    "water": 21,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 42491
+  },
+  {
+   "tile": "4_3",
+   "tx": 4,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 133,
+    "roads": 13,
+    "water": 3,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 29418
+  },
+  {
+   "tile": "4_4",
+   "tx": 4,
+   "ty": 4,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 8000.0,
+    "z_max": 10000.0
+   },
+   "counts": {
+    "buildings": 1401,
+    "roads": 68,
+    "water": 20,
+    "green": 1,
+    "rail": 0,
+    "places": 8
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 254873
+  },
+  {
+   "tile": "4_5",
+   "tx": 4,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 6246,
+    "roads": 265,
+    "water": 50,
+    "green": 4,
+    "rail": 0,
+    "places": 1
+   },
+   "crowd": {
+    "density": 0.9,
+    "zone": "market_transport",
+    "rush_hour_mult": 1.3,
+    "night_mult": 0.15
+   },
+   "bytes": 1142667
+  },
+  {
+   "tile": "4_6",
+   "tx": 4,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 5755,
+    "roads": 221,
+    "water": 40,
+    "green": 2,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1053228
+  },
+  {
+   "tile": "4_7",
+   "tx": 4,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 606,
+    "roads": 33,
+    "water": 13,
+    "green": 2,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.5,
+    "zone": "park",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 120125
+  },
+  {
+   "tile": "4_8",
+   "tx": 4,
+   "ty": 8,
+   "bounds_m": {
+    "x_min": 8000.0,
+    "x_max": 10000.0,
+    "z_min": 16000.0,
+    "z_max": 18000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 911
+  },
+  {
+   "tile": "5_-1",
+   "tx": 5,
+   "ty": -1,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": -2000.0,
+    "z_max": 0.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 607
+  },
+  {
+   "tile": "5_-3",
+   "tx": 5,
+   "ty": -3,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": -6000.0,
+    "z_max": -4000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 894
+  },
+  {
+   "tile": "5_-4",
+   "tx": 5,
+   "ty": -4,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": -8000.0,
+    "z_max": -6000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 4,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 2069
+  },
+  {
+   "tile": "5_-6",
+   "tx": 5,
+   "ty": -6,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": -12000.0,
+    "z_max": -10000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 1,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 770
+  },
+  {
+   "tile": "5_1",
+   "tx": 5,
+   "ty": 1,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": 2000.0,
+    "z_max": 4000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 803
+  },
+  {
+   "tile": "5_2",
+   "tx": 5,
+   "ty": 2,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": 4000.0,
+    "z_max": 6000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 1,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 699
+  },
+  {
+   "tile": "5_3",
+   "tx": 5,
+   "ty": 3,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": 6000.0,
+    "z_max": 8000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 2,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 860
+  },
+  {
+   "tile": "5_5",
+   "tx": 5,
+   "ty": 5,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": 10000.0,
+    "z_max": 12000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 3,
+    "water": 0,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1386
+  },
+  {
+   "tile": "5_6",
+   "tx": 5,
+   "ty": 6,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": 12000.0,
+    "z_max": 14000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 5,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 1938
+  },
+  {
+   "tile": "5_7",
+   "tx": 5,
+   "ty": 7,
+   "bounds_m": {
+    "x_min": 10000.0,
+    "x_max": 12000.0,
+    "z_min": 14000.0,
+    "z_max": 16000.0
+   },
+   "counts": {
+    "buildings": 0,
+    "roads": 0,
+    "water": 1,
+    "green": 0,
+    "rail": 0,
+    "places": 0
+   },
+   "crowd": {
+    "density": 0.35,
+    "zone": "mixed",
+    "rush_hour_mult": 1.1,
+    "night_mult": 0.3
+   },
+   "bytes": 15108
+  }
+ ]
+}
