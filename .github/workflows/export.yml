@@ -52,6 +52,13 @@ jobs:
             rmdir ~/.local/share/godot/export_templates/4.4.1.stable/templates
           fi
           ls ~/.local/share/godot/export_templates/4.4.1.stable/
+          # Windows export in 4.4.1 looks for windows_*_0.exe (arch index)
+          # while the .tpz ships windows_*_x86_64.exe — provide both names.
+          cd ~/.local/share/godot/export_templates/4.4.1.stable
+          for f in windows_*_x86_64.exe; do
+            [ -f "$f" ] && cp "$f" "${f/x86_64/0}" && cp "$f" "${f/x86_64/1}"
+          done
+          ls windows* || true
           /tmp/godot/godot --version
 
       - name: Headless import
