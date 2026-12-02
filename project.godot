@@ -1,0 +1,40 @@
+; Engine configuration file.
+; Dhaka GTA — GTA-like open-world Dhaka in Godot 4.4.1
+; Mobile renderer for Android. Godot 4.4.1 stable, used consistently
+; in project.godot, export_presets.cfg and .github/workflows/export.yml
+
+config_version=5
+
+[application]
+
+config/name="Dhaka GTA"
+config/description="GTA-like open-world Dhaka game — real OpenStreetMap city, Bengali UI, metro train, FM radio, missions, police."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.4", "Mobile")
+boot_splash/bg_color=Color(0.05, 0.05, 0.12, 1)
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.35, 0.55, 0.85, 1)
+anti_aliasing/quality/msaa_3d=1

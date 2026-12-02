@@ -1,0 +1,20 @@
+# Godot
+.godot/
+*.godot.uid
+# OSM raw data — never commit (hundreds of MB)
+.osm-cache/
+*.osm.pbf
+*.osm.bz2
+# Python venv
+.venv/
+__pycache__/
+# Build outputs / signing
+build/
+debug.keystore
+*.keystore
+*.apk
+*.exe
+*.pck
+# OS
+.DS_Store
+Thumbs.db

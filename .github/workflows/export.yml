@@ -1,0 +1,78 @@
+name: Export Dhaka GTA (Godot 4.4.1)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17 (Android export)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Download Godot 4.4.1 + export templates
+        run: |
+          set -e
+          mkdir -p /tmp/godot
+          cd /tmp/godot
+          curl -sL -o godot.zip https://github.com/godotengine/godot/releases/download/4.4.1-stable/Godot_v4.4.1-stable_linux.x86_64.zip
+          unzip -q godot.zip
+          mv Godot_v4.4.1-stable_linux.x86_64 godot
+          chmod +x godot
+          curl -sL -o templates.tpz https://github.com/godotengine/godot/releases/download/4.4.1-stable/Godot_v4.4.1-stable_export_templates.tpz
+          mkdir -p ~/.local/share/godot/export_templates/4.4.1.stable
+          unzip -q templates.tpz -d ~/.local/share/godot/export_templates/4.4.1.stable
+          # templates.tpz extracts a templates/ subfolder; move its contents up if needed
+          if [ -d ~/.local/share/godot/export_templates/4.4.1.stable/templates ]; then
+            mv ~/.local/share/godot/export_templates/4.4.1.stable/templates/* ~/.local/share/godot/export_templates/4.4.1.stable/
+            rmdir ~/.local/share/godot/export_templates/4.4.1.stable/templates
+          fi
+          ls ~/.local/share/godot/export_templates/4.4.1.stable/
+          /tmp/godot/godot --version
+
+      - name: Headless import
+        run: |
+          /tmp/godot/godot --headless --import --path . 2>&1 | tail -50
+
+      - name: Generate debug keystore (test signing only — no real keystore committed)
+        run: |
+          keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Rafi, OU=Dhaka GTA, O=rafixbo, C=BD" -noprompt
+          ls -lh debug.keystore
+
+      - name: Export Android APK
+        run: |
+          mkdir -p build/android build/windows
+          /tmp/godot/godot --headless --path . --export-release "Android" build/android/dhaka-gta.apk 2>&1 | tail -80
+          ls -lh build/android/
+
+      - name: Export Windows (best effort — APK is the primary target)
+        continue-on-error: true
+        run: |
+          /tmp/godot/godot --headless --path . --export-release "Windows Desktop" build/windows/dhaka-gta.exe 2>&1 | tail -40
+          ls -lh build/windows/ || true
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: dhaka-gta-android-apk
+          path: build/android/dhaka-gta.apk
+          if-no-files-found: error
+
+      - name: Upload Windows build
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dhaka-gta-windows
+          path: build/windows/
+          if-no-files-found: ignore
