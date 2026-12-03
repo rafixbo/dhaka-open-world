@@ -4,6 +4,17 @@ GTA-like open-world game in **Godot 4.4.1** — the whole of **Dhaka city from r
 
 Repo: https://github.com/rafixbo/dhaka-open-world
 
+## v2 (2026-12-03) — ফোনে ভাঙা ছিল, ঠিক করা হয়েছে
+
+Rafi ফোনে খেলে জানিয়েছিল: খেললেই নিচে পড়ে যাওয়া, সব ছোট লাগা, কন্ট্রোল ভাঙা। কারণ কোডে পাওয়া গেছে:
+
+1. **নিচে পড়ে যাওয়া:** আসল ম্যাপে (scenes/map/dhaka_map.tscn + scripts/map_loader.gd) **কোনো collision-ই ছিল না** — শুধু দেখার মতো mesh। একমাত্র মাটির collision ছিল TestGround-এ, কিন্তু আসল ম্যাপ থাকলে সেটা ব্যবহারই হতো না। তাই player, গাড়ি, NPC — সবাই চিরকাল পড়তেই থাকত। ঠিক: ম্যাপে অসীম y=0 মাটির collision (WorldBoundaryShape3D) + প্রতি tile-এ বড় ৮০টি building-এর collision box। আর safety net: কেউ y < −10 গেলে Dhanmondi spawn-এ ফিরিয়ে আনা হয়।
+2. **সব ছোট:** ম্যাপের scale ঠিকই ছিল (১ ইউনিট = ১ মিটার, player ১.৭ মিটার, building ৬–২১ মিটার) — কিন্তু গেম portrait orientation-এ চলত, আর ক্যামেরা ছিল ৭ মিটার দূরে, FOV ৭০। ঠিক: landscape orientation (project + Android export preset), ক্যামেরা ৫.২ মিটার, FOV ৬২।
+3. **কন্ট্রোল:** জয়স্টিক ছিল ১৪০px, বোতাম ১১০×৫২px — আঙুলে চাপা যেত না; ব্রেক বোতামের কোডে লেখা ছিল `pass` (কিছুই করত না); বোতাম চাপলেই ক্যামেরা ঘুরত। ঠিক: জয়স্টিক ২০০px, বোতাম ১৬০×৬৮px, বড় বাংলা লেখা, ব্রেক এখন hold করলে গাড়ি থামে, বোতামের টাচ আর ক্যামেরা ঘোরায় না।
+4. **আরেকটা ভাঙা জিনিস ধরা পড়েছে:** `.tscn` ফাইলে `#` দিয়ে comment লেখা যায় না — ওতে scene parse ভেঙে যেত (touch_controls.tscn v1-এ লোডই হতো না, player-এর spring_length-ও ডিফল্ট হয়ে যেত)। সব `#` comment `;` করা হয়েছে।
+
+**পরীক্ষা (scripts/test_v2.gd, Godot 4.4.1 headless): V2 TEST PASS** — 10 সেকেন্ড player Y 0.0, 600/600 ফ্রেম মাটিতে; জয়স্টিক দিয়ে ২ সেকেন্ডে ৩.১৭ মিটার হাঁটা; গাড়িতে উঠে ৭.৫৬ মিটার চালানো, গাড়ির Y −০.১০; ব্রেক ১৮ → ০ কিমি/ঘণ্টা; ২৫ NPC, সর্বনিম্ন Y −০.৬৪। ফোনে আসল পরীক্ষা এখনো Rafi-ই করবে।
+
 ## ডাউনলোড (APK)
 
 The APK is built by GitHub Actions (Godot 4.4.1, Mobile renderer) — not by hand:

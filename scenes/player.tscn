@@ -12,12 +12,15 @@ script = ExtResource("1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
 shape = SubResource("cap")
 [node name="SpringArm3D" type="SpringArm3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
-spring_length = 7.0
-rotation = Vector3(-0.35, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
+; v2: was 7.0 m / FOV 70 - the 1.7 m player and nearby buildings filled too
+; little of a phone screen ("sob choto"). Closer + narrower: player and
+; street fill the frame, buildings read at real size.
+spring_length = 5.2
+rotation = Vector3(-0.3, 0, 0)
 [node name="Camera3D" type="Camera3D" parent="SpringArm3D"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-fov = 70.0
+fov = 62.0
 current = true
 [node name="Weapon" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)

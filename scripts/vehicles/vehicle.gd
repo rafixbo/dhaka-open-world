@@ -21,6 +21,10 @@ var auto_drive: bool = false
 var path: Array[Vector3] = []
 var path_index: int = 0
 var headlights_on: bool = false
+# v2: touch brake held state, set by main.gd from the Brake button
+# (button_down / button_up). v1 only read the keyboard brake action, so the
+# touch Brake button did nothing.
+var brake_touch: bool = false
 var _horn_player: AudioStreamPlayer3D = null
 var _engine_player: AudioStreamPlayer3D = null
 var _headlight_l: SpotLight3D = null
@@ -146,7 +150,7 @@ func _physics_process(delta: float) -> void:
 			steering = p.move_input.x
 		else:
 			steering = Input.get_axis("move_left", "move_right")
-		braking = Input.is_action_pressed("brake")
+		braking = Input.is_action_pressed("brake") or brake_touch
 		if Input.is_action_just_pressed("horn"):
 			horn()
 	elif auto_drive:
@@ -178,6 +182,11 @@ func _physics_process(delta: float) -> void:
 	velocity = forward * speed
 	velocity.y = -0.5 if is_on_floor() else velocity.y - 22.0 * delta
 	move_and_slide()
+	# v2 safety net (v1: vehicles fell through the void with the player).
+	if global_position.y < -10.0:
+		global_position = Vector3(global_position.x, 0.5, global_position.z)
+		velocity = Vector3.ZERO
+		speed = 0.0
 	# Engine sound pitch follows speed (if a stream is assigned by main).
 	if _engine_player and _engine_player.stream:
 		_engine_player.pitch_scale = 0.7 + absf(speed) / max_speed * 0.9

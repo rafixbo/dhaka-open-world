@@ -45,6 +45,10 @@ func flee_from(pos: Vector3) -> void:
 	wp_index = 0
 
 func _physics_process(delta: float) -> void:
+	# v2 safety net (v1: NPCs fell through the void too — the crowd vanished).
+	if global_position.y < -10.0:
+		global_position = Vector3(global_position.x, 0.5, global_position.z)
+		velocity = Vector3.ZERO
 	if state == "flee":
 		flee_timer -= delta
 		if flee_timer <= 0.0:

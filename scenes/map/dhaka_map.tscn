@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/map_loader.gd" id="1_map"]
 [ext_resource type="Texture2D" path="res://scenes/map/textures/ground_base.png" id="2_ground"]
@@ -25,6 +25,8 @@ roughness = 1.0
 [sub_resource type="PlaneMesh" id="GroundMesh_1"]
 size = Vector2(18000, 27000)
 
+[sub_resource type="WorldBoundaryShape3D" id="GroundCol_1"]
+
 [node name="DhakaMap" type="Node3D"]
 script = ExtResource("1_map")
 
@@ -32,6 +34,16 @@ script = ExtResource("1_map")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
 mesh = SubResource("GroundMesh_1")
 surface_material_override/0 = SubResource("GroundMat_1")
+
+; v2 FIX (fall-through root cause): the visual ground PlaneMesh above had
+; NO collision at all, and MapLoader builds visual-only meshes too - so the
+; player, vehicles and NPCs fell forever. This infinite y=0 plane is the
+; solid ground for the whole flat city. Player/vehicle/NPC masks (1) match
+; this StaticBody's default layer (1).
+[node name="GroundCollision" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GroundCollision"]
+shape = SubResource("GroundCol_1")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_1")

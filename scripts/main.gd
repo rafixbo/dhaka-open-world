@@ -23,6 +23,8 @@ var touch: TouchControls = null
 var weapon: Weapon = null
 var _busted: bool = false
 var _mission_menu_open: bool = false
+# v2: touch brake held state (from TouchControls.brake_held_changed).
+var _touch_brake: bool = false
 
 func _ready() -> void:
 	# 1. Map or fallback test ground.
@@ -77,6 +79,8 @@ func _ready() -> void:
 	player.name = "Player"
 	add_child(player)
 	player.global_position = DhakaCoords.latlon_to_vec3(23.7460, 90.3750, 0.2)
+	# v2: record the safe spawn for the fall safety net (player.gd).
+	player.spawn_pos = player.global_position + Vector3(0, 0.8, 0)
 	weapon = player.get_node_or_null("Weapon") as Weapon
 	# Point the map tile streamer at the player (map_loader only reads
 	# player_path in _ready, so set its internal player directly).
@@ -133,6 +137,8 @@ func _connect_signals() -> void:
 		weapon.shot_fired.connect(func() -> void: wanted.add_stars(1))
 	touch.joystick_changed.connect(func(v: Vector2) -> void: player.move_input = v)
 	touch.button_pressed.connect(_on_touch_button)
+	# v2: brake hold — the touch Brake button finally brakes the car.
+	touch.brake_held_changed.connect(func(held: bool) -> void: _touch_brake = held)
 	day_night.hour_changed.connect(func(h: float) -> void: hud.set_time(h, day_night.weather))
 
 func _on_entered_vehicle(v: Node) -> void:
@@ -163,7 +169,10 @@ func _on_touch_button(action: String) -> void:
 			if player.in_vehicle is Vehicle:
 				(player.in_vehicle as Vehicle).horn()
 		"brake":
-			pass  # brake is held via keyboard; touch brake handled in vehicle input — see note
+			# v2: was literally `pass` — the touch brake did nothing.
+			# Real braking is the HOLD signal (brake_held_changed -> _touch_brake
+			# -> Vehicle.brake_touch); a tap alone only flashes the button.
+			pass
 		"radio":
 			radio.toggle()
 			if radio.is_on:
@@ -211,6 +220,7 @@ func respawn_player() -> void:
 	if player.in_vehicle != null:
 		player.exit_vehicle()
 	player.global_position = DhakaCoords.latlon_to_vec3(23.7460, 90.3750, 0.2)
+	player.spawn_pos = player.global_position + Vector3(0, 0.8, 0)
 	player.health = 100
 	player.dead = false
 	player.heal(100)
@@ -267,6 +277,8 @@ func _unhandled_input(event: InputEvent) -> void:
 func _process(_delta: float) -> void:
 	# HUD live values.
 	if player.in_vehicle is Vehicle:
+		# v2: feed the touch brake hold into the driven vehicle every frame.
+		(player.in_vehicle as Vehicle).brake_touch = _touch_brake
 		hud.set_speed((player.in_vehicle as Vehicle).speed_kmh())
 	else:
 		hud.set_speed(Vector2(player.velocity.x, player.velocity.z).length() * 3.6)

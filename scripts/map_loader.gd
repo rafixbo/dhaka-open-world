@@ -46,6 +46,15 @@ var _origin := Vector3.ZERO
 
 # Shared resources, built once.
 var _box_mesh: BoxMesh = null
+# v2: unit box shape shared by every building CollisionShape3D (scaled via
+# the shape node's transform). Buildings need collision or the player walks
+# straight through them — v1 had visual-only MultiMesh buildings.
+var _unit_box_shape: BoxShape3D = null
+# v2: how many of the largest buildings per tile get a real collision box.
+# Capped on purpose — 5,000 boxes/tile would kill a phone; the 80 biggest
+# cover the buildings a player actually walks into. Ground collision is the
+# infinite plane in dhaka_map.tscn, not here.
+const BUILDING_COLLISION_PER_TILE := 80
 var _facade_mats: Dictionary = {}    # variant -> StandardMaterial3D
 var _facade_meshes: Dictionary = {}  # variant -> MultiMesh (per tile, rebuilt)
 var _asphalt_mat: StandardMaterial3D = null
@@ -98,6 +107,8 @@ func _std_mat(albedo: Color, tex_path: String = "", roughness: float = 0.9) -> S
 func _build_shared_resources() -> void:
 	_box_mesh = BoxMesh.new()
 	_box_mesh.size = Vector3.ONE
+	_unit_box_shape = BoxShape3D.new()
+	_unit_box_shape.size = Vector3.ONE
 	_facade_mats["concrete"] = _std_mat(Color.WHITE, "res://scenes/map/textures/facade_concrete.png", 0.85)
 	_facade_mats["brick"] = _std_mat(Color.WHITE, "res://scenes/map/textures/facade_brick.png", 0.9)
 	_facade_mats["yellow"] = _std_mat(Color.WHITE, "res://scenes/map/textures/facade_yellow.png", 0.85)
@@ -220,10 +231,18 @@ func get_crowd_density_at(world_pos: Vector3) -> float:
 	return 0.35
 
 
+func _safe_color(raw: String, fallback: String = "#C9BFA9") -> Color:
+	# Some OSM rows carry an empty/broken color string; Color.html("") prints
+	# "Invalid color code" errors on every tile load. Guard it once here.
+	var s := raw.strip_edges()
+	if s.length() < 4 or not s.begins_with("#"):
+		s = fallback
+	return Color.html(s)
+
 func _facade_variant_for(b: Dictionary) -> String:
 	if bool(b.get("shop", false)):
 		return "shop"
-	var c := Color.html(String(b.get("color", "#C9BFA9")))
+	var c := _safe_color(String(b.get("color", "#C9BFA9")))
 	var r := c.r
 	var g := c.g
 	var bl := c.b
@@ -335,7 +354,7 @@ func _build_buildings(parent: Node3D, buildings: Array) -> void:
 			# Box local X runs along the longest footprint edge.
 			var basis := Basis(Vector3.UP, -ang).scaled(Vector3(w, h, d))
 			mm.set_instance_transform(i, Transform3D(basis, Vector3(cx, h * 0.5, cz)))
-			mm.set_instance_color(i, Color.html(String(b.get("color", "#C9BFA9"))))
+			mm.set_instance_color(i, _safe_color(String(b.get("color", "#C9BFA9"))))
 			if bool(b.get("tank", false)):
 				tanks.append([Vector3(cx, h, cz), w, d])
 			i += 1
@@ -343,6 +362,50 @@ func _build_buildings(parent: Node3D, buildings: Array) -> void:
 		mmi.multimesh = mm
 		mmi.material_override = _facade_mats[variant]
 		parent.add_child(mmi)
+	# v2: collision for the largest buildings in this tile (see header note).
+	# One StaticBody3D, one CollisionShape3D per building, all sharing the
+	# unit BoxShape3D — the shape node transform carries size/rotation.
+	var scored: Array = []
+	for b in buildings:
+		var pts: Array = b["pts"]
+		var min_x := 1e9
+		var max_x := -1e9
+		var min_z := 1e9
+		var max_z := -1e9
+		var cx := 0.0
+		var cz := 0.0
+		for p in pts:
+			var px := float(p[0])
+			var pz := float(p[1])
+			min_x = min(min_x, px)
+			max_x = max(max_x, px)
+			min_z = min(min_z, pz)
+			max_z = max(max_z, pz)
+			cx += px
+			cz += pz
+		cx /= pts.size()
+		cz /= pts.size()
+		var w := maxf(max_x - min_x, 2.0)
+		var d := maxf(max_z - min_z, 2.0)
+		var h := maxf(float(b.get("h", 9.0)), 2.5)
+		scored.append({"area": w * d, "w": w, "d": d, "h": h,
+			"ang": _longest_edge_angle(pts), "cx": cx, "cz": cz})
+	scored.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return float(a["area"]) > float(b["area"]))
+	var body := StaticBody3D.new()
+	body.name = "BuildingCollision"
+	parent.add_child(body)
+	var n_col := 0
+	for s in scored:
+		if n_col >= BUILDING_COLLISION_PER_TILE:
+			break
+		var cs := CollisionShape3D.new()
+		cs.shape = _unit_box_shape
+		var basis := Basis(Vector3.UP, -float(s["ang"])).scaled(
+			Vector3(float(s["w"]), float(s["h"]), float(s["d"])))
+		cs.transform = Transform3D(basis,
+			Vector3(float(s["cx"]), float(s["h"]) * 0.5, float(s["cz"])))
+		body.add_child(cs)
+		n_col += 1
 	# Roof water tanks: one shared small-box MultiMesh for the whole tile.
 	if not tanks.is_empty():
 		var tmm := MultiMesh.new()

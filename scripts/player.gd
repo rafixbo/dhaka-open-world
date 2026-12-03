@@ -15,6 +15,11 @@ const ACCEL := 18.0
 
 var health: int = 100
 var money: int = 500  # starting ৳500
+# v2 safety net: last known good ground position. main.gd sets this right
+# after spawning the player. If the player ever falls below the world
+# (y < -10 — the v1 bug), he is teleported back here instead of falling
+# forever. Default = Dhanmondi spawn, so it is valid even if main forgets.
+var spawn_pos: Vector3 = DhakaCoords.latlon_to_vec3(23.7460, 90.3750, 1.0)
 var in_vehicle: Node = null
 var current_vehicle: Node = null  # nearest vehicle, set by main.gd / proximity
 var move_input: Vector2 = Vector2.ZERO  # touch joystick feeds this
@@ -93,6 +98,11 @@ func _physics_process(delta: float) -> void:
 	if in_vehicle != null:
 		return
 	if dead:
+		return
+	# v2 safety net (v1: player fell through the void forever, no floor).
+	if global_position.y < -10.0:
+		global_position = spawn_pos
+		velocity = Vector3.ZERO
 		return
 	var input_dir := Vector2.ZERO
 	input_dir.x = Input.get_axis("move_left", "move_right")
